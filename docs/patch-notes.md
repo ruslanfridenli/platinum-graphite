@@ -42,3 +42,4 @@
 - patch 47 — platinum graphite — shader lab
 - patch 48 — platinum graphite — shader lab
 - patch 49 — platinum graphite — shader lab
+- patch 54 — platinum graphite — shader lab
