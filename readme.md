@@ -1,6 +1,6 @@
-# Platinum Graphite — Shader Lab
+# platinum graphite — shader lab
 
-A WebGL shader playground: five hand-written GLSL fragment shaders (plasma, voronoi, mandelbrot, aurora, fluid) with live hue/speed/mouse uniforms and inspectable source.
+a webgl shader playground: five hand-written glsl fragment shaders (plasma, voronoi, mandelbrot, aurora, fluid) with live hue/speed/mouse uniforms and inspectable source.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A WebGL shader playground: five hand-written GLSL fragment shaders (plasma, voro
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/platinum-graphite/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/platinum-graphite/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A WebGL shader playground: five hand-written GLSL fragment shaders (plasma, voro
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Five GLSL fragment shader presets
-- Live uniforms: hue, speed, mouse interaction
-- Raw GLSL source viewer
-- 60fps WebGL rendering
-- Keyboard/mouse/touch friendly
-- English/German interface
+- five glsl fragment shader presets
+- live uniforms: hue, speed, mouse interaction
+- raw glsl source viewer
+- 60fps webgl rendering
+- keyboard/mouse/touch friendly
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/platinum-graphite.git
@@ -40,26 +40,26 @@ cd platinum-graphite
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Platinum Graphite — Shader-Labor
+### platinum graphite — shader-labor
 
-Ein WebGL-Shader-Playground: fünf handgeschriebene GLSL-Fragmentshader (Plasma, Voronoi, Mandelbrot, Polarlicht, Fluid) mit Live-Farbton-/Tempo-/Maus-Uniforms und einsehbarem Quelltext.
+ein webgl-shader-playground: fünf handgeschriebene glsl-fragmentshader (plasma, voronoi, mandelbrot, polarlicht, fluid) mit live-farbton-/tempo-/maus-uniforms und einsehbarem quelltext.
 
-### Funktionen
+### funktionen
 
-- Fünf GLSL-Fragmentshader-Presets
-- Live-Uniforms: Farbton, Tempo, Maus-Interaktion
-- GLSL-Quelltext-Ansicht
-- 60fps-WebGL-Rendering
-- Tastatur-/Maus-/Touch-tauglich
-- Englische/deutsche Oberfläche
+- fünf glsl-fragmentshader-presets
+- live-uniforms: farbton, tempo, maus-interaktion
+- glsl-quelltext-ansicht
+- 60fps-webgl-rendering
+- tastatur-/maus-/touch-tauglich
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/platinum-graphite.git
@@ -67,18 +67,14 @@ cd platinum-graphite
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
