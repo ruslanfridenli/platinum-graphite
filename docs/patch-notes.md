@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — platinum graphite — shader lab
+- patch 8 — platinum graphite — shader lab
