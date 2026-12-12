@@ -151,3 +151,4 @@
 - patch 75 — platinum graphite — shader lab
 - patch 76 — platinum graphite — shader lab
 - patch 77 — platinum graphite — shader lab
+- patch 78 — platinum graphite — shader lab
