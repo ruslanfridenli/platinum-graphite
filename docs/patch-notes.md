@@ -519,3 +519,4 @@
 - patch 244 — platinum graphite — shader lab
 - patch 245 — platinum graphite — shader lab
 - patch 246 — platinum graphite — shader lab
+- patch 247 — platinum graphite — shader lab
